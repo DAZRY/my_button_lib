@@ -1,12 +1,7 @@
-import 'package:flutter_test/flutter_test.dart';
+library my_button_lib;
 
-import 'package:my_button_lib/my_button_lib.dart';
+// Ekspor semua widget dari folder src/
 
-void main() {
-  test('adds one to input values', () {
-    final calculator = Calculator();
-    expect(calculator.addOne(2), 3);
-    expect(calculator.addOne(-7), -6);
-    expect(calculator.addOne(0), 1);
-  });
-}
+export 'src/custom_button.dart';
+export 'src/custom_text.dart';
+
